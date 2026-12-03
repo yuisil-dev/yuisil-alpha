@@ -438,3 +438,23 @@ button#receivedBtn {
   font-weight: bold;
   text-decoration: none;
 }
+
+.new-yuisil-notice .new-yuisil-link {
+  margin-bottom: 0.75rem;
+}
+
+/* 記録を保存したあとのモーダルでの、新しいユイシルへの案内 */
+.new-yuisil-modal {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #fff7f2;
+  text-align: center;
+}
+
+.new-yuisil-modal p {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--text-color);
+}
